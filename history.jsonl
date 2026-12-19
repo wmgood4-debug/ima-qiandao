@@ -77,3 +77,4 @@
 {"date":"2026-12-19","error":"[错误] 刷新登录失败: code=41 msg=type:business, code:41, msg:登录过期，请重新登录, caused by type:business, code:42002, msg:refresh token error code is not 0, ErrCode: 42002, ErrMsg: refresh_token expired, rid: 6b2631eb-040a933d-0c93d2ee"}
 {"date":"2026-12-19","error":"[错误] 刷新登录失败: code=41 msg=type:business, code:41, msg:登录失败，请重新登录, caused by type:business, code:110031, msg:refresh key expired"}
 {"date":"2026-12-19","error":"[错误] 刷新登录失败: code=41 msg=type:business, code:41, msg:登录失败，请重新登录, caused by type:business, code:110031, msg:refresh key expired"}
+{"date":"2026-12-19","error":"[错误] 刷新登录失败: code=41 msg=type:business, code:41, msg:登录失败，请重新登录, caused by type:business, code:110031, msg:refresh key expired"}
